@@ -1,3 +1,5 @@
 Welcome to the DNNpublic wiki!
 
-<img src="https://render.githubusercontent.com/render/math?math=%24%20w_%7BO_2%2Cabs%7D%3Dw_%7BO_1%2Ctr%7D%2Bw_%7BO_2%2Crel%7D%2Bw_%7BO_2%2Ccor%7D%3Dw_%7BO_1%2Ctr%7D%3D%5C%3Dw_%7BO_1%2Cabs%7D%2B%5B%5Cvarepsilon%2Cr_%7BO_1%2CO_2%7D%5D%2B%5B%5Comega%2C%5B%5Comega%2Cr_%7BO_1%2CO_2%7D%5D%5D%3D%5C%3Dw_%7BO_1%2Cabs%7D%2Bl_%7BO_1%2CO_2%7D%5B%5Cfrac%7Bd%7D%7Bdt%7D(%5Cdot%7B%5Calpha_2%7Dk_%7Bx_1%7D)%2Ck_%7Bz_1%7D%5D%2B%5Cdot%7B%5Calpha%7D2%5E2l%7BO_1%2CO_2%7D%5Bk_%7Bx_1%7D%2C%5Bk_%7Bx_1%7D%2Ck_%7Bz_1%7D%5D%5D%3D%5C%3Dw_%7BO_1%2Cabs%7D%2Bl_%7BO_1%2CO_2%7D%5B%5Cddot%7B%5Calpha%7D2k%7Bx_1%7D%2B%5Calpha_2%5Cfrac%7Bd%7D%7Bdt%7Dk_%7Bx_1%7D%2Ck_%7Bz_1%7D%5D%2B%5Cdot%7B%5Calpha%7D2%5E2l%7BO_1%2CO_2%7D%5Bk_%7Bx_1%7D%2C%5Bk_%7Bx_1%7D%2Ck_%7Bz_1%7D%5D%5D%3D%5C%3Dw_%7BO_1%2Cabs%7D%2Bl_%7BO_1%2CO_2%7D%5B%5Cddot%7B%5Calpha%7D2k%7Bx_1%7D%2B%5Calpha_2%5Cfrac%7Bd%7D%7Bdt%7Dk_%7Bx_1%7D%2Ck_%7Bz_1%7D%5D-%5Cdot%7B%5Calpha%7D2%5E2l%7BO_1%2CO_2%7Dk_%7Bz_1%7D%3D%5C%3Dw_%7BO_1%2Cabs%7D%2Bl_%7BO_1%2CO_2%7D(%5Cddot%7B%5Calpha%7D2k%7Bx_1%7D%2B%5Calpha_2%5Cdot%7B%5Calpha%7D2k%7By_1%7D)-%5Cdot%7B%5Calpha%7D2%5E2l%7BO_1%2CO_2%7Dk_%7Bz_1%7D%24">
+```math
+a^2+b^2=c^2
+```
