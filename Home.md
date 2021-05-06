@@ -1,1 +1,3 @@
 Welcome to the DNNpublic wiki!
+
+$ w_{O_2,abs}=w_{O_1,tr}+w_{O_2,rel}+w_{O_2,cor}=w_{O_1,tr}=\\=w_{O_1,abs}+[\varepsilon,r_{O_1,O_2}]+[\omega,[\omega,r_{O_1,O_2}]]=\\=w_{O_1,abs}+l_{O_1,O_2}[\frac{d}{dt}(\dot{\alpha_2}k_{x_1}),k_{z_1}]+\dot{\alpha}_2^2l_{O_1,O_2}[k_{x_1},[k_{x_1},k_{z_1}]]=\\=w_{O_1,abs}+l_{O_1,O_2}[\ddot{\alpha}_2k_{x_1}+\alpha_2\frac{d}{dt}k_{x_1},k_{z_1}]+\dot{\alpha}_2^2l_{O_1,O_2}[k_{x_1},[k_{x_1},k_{z_1}]]=\\=w_{O_1,abs}+l_{O_1,O_2}[\ddot{\alpha}_2k_{x_1}+\alpha_2\frac{d}{dt}k_{x_1},k_{z_1}]-\dot{\alpha}_2^2l_{O_1,O_2}k_{z_1}=\\=w_{O_1,abs}+l_{O_1,O_2}(\ddot{\alpha}_2k_{x_1}+\alpha_2\dot{\alpha}_2k_{y_1})-\dot{\alpha}_2^2l_{O_1,O_2}k_{z_1}$
